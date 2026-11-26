@@ -1,0 +1,9 @@
+{
+  "name": "shopvn-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "cd client && npm ci && npm run build && cd ../server && npm ci && npm run build",
+    "start": "cd server && npm run serve"
+  }
+}

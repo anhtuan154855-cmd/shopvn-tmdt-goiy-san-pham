@@ -1,0 +1,6 @@
+[build]
+buildCommand = "cd client && npm ci && npm run build && cd ../server && npm ci && npm run build"
+
+[deploy]
+startCommand = "cd server && npm run serve"
+restartPolicy = "ON_FAILURE"
